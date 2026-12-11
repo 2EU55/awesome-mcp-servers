@@ -208,6 +208,8 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 <br />
 
+- <img src="https://jvlangai.com/favicon.svg" height="14"/> [Jvlang Relay Monitor](https://github.com/2EU55/jvlang-relay-cli) - Read-only MIT stdio & Streamable HTTP MCP server for querying daily uptime and public pricing snapshots across 775+ LLM API relays (zero API key required).
+
 ## 🔍 <a name="search-web"></a>Search & Web
 
 > Web content access and automation capabilities. Enables searching, scraping, and processing web content in AI-friendly formats.
